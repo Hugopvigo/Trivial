@@ -1561,7 +1561,7 @@ const QUESTIONS = [
   },
   {
     q: "¿Quién pintó La Maja Desnuda?",
-    a: ["Goya","Velázquez","Ribera","Goya"],
+    a: ["Goya","Velázquez","Ribera","Murillo"],
     c: 0, cat: "Arte y Literatura"
   },
   {
@@ -2405,7 +2405,7 @@ const QUESTIONS = [
     c: 1, cat: "Historia"
   },
   {
-    q: "¿Quién fue Alexander the Great?",
+    q: "¿Quién fue Alejandro Magno?",
     a: ["Un filósofo griego","Un rey macedonio","Un general romano","Un emperador persa"],
     c: 1, cat: "Historia"
   },
@@ -2940,18 +2940,8 @@ const QUESTIONS = [
     c: 1, cat: "Cine y Música"
   },
   {
-    q: "¿Quién canta 'Waka Waka' del Mundial 2010?",
-    a: ["Rihanna","Shakira","Beyoncé","Jennifer Lopez"],
-    c: 1, cat: "Cine y Música"
-  },
-  {
     q: "¿Qué director hizo El Origen (Inception)?",
     a: ["Spielberg","Nolan","Tarantino","Cameron"],
-    c: 1, cat: "Cine y Música"
-  },
-  {
-    q: "¿Qué banda española cantó 'La Flaca'?",
-    a: ["Héroes del Silencio","Jarabe de Palo","Mecano","El Canto del Loco"],
     c: 1, cat: "Cine y Música"
   },
   {
@@ -3350,13 +3340,13 @@ const QUESTIONS = [
     c: 2, cat: "Historia"
   },
   {
-    q: "¿Qué scientist descubrió la penicilina?",
+    q: "¿Qué científico descubrió la penicilina?",
     a: ["Louis Pasteur","Alexander Fleming","Robert Koch","Joseph Lister"],
     c: 1, cat: "Ciencia"
   },
   {
     q: "¿Cuál es la unidad de medida de la corriente eléctrica?",
-    a: ["Voltio,Vatio,Amperio,Ohmio"],
+    a: ["Voltio","Vatio","Amperio","Ohmio"],
     c: 2, cat: "Ciencia"
   },
   {
@@ -3395,11 +3385,6 @@ const QUESTIONS = [
     c: 2, cat: "Cine y Música"
   },
   {
-    q: "¿Qué significa WiFi?",
-    a: ["Wireless Fidelity","Wide Field","Wireless Finder","Wide Fidelity"],
-    c: 0, cat: "Tecnología"
-  },
-  {
     q: "¿En qué año se lanzó YouTube?",
     a: ["2003","2005","2007","2009"],
     c: 1, cat: "Tecnología"
@@ -3410,8 +3395,8 @@ const QUESTIONS = [
     c: 2, cat: "Tecnología"
   },
   {
-    q: "¿Qué sport se practica en un ring?",
-    a: ["Judo","Boxeo","Esgrima","Lucha libre"],
+    q: "¿Qué deporte se practica en un ring con guantes acolchados?",
+    a: ["Judo","Boxeo","Esgrima","Taekwondo"],
     c: 1, cat: "Deportes"
   },
   {

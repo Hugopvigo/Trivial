@@ -1,5 +1,5 @@
 <meta property="og:title" content="TRIVIAL">
-<meta property="og:description" content="Un trivial diario de cultura general en español, con 686 preguntas y nueve categorías.">
+<meta property="og:description" content="Un trivial diario de cultura general en español, con 683 preguntas y nueve categorías.">
 <meta property="og:image" content="https://raw.githubusercontent.com/Hugopvigo/Trivial/main/docs/capturas/og.png">
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Un trivial diario de cultura general en español, con 686 preguntas y nueve categorías.</b><br>
+  <b>Un trivial diario de cultura general en español, con 683 preguntas y nueve categorías.</b><br>
   La partida del día es la misma para todo el mundo; el modo libre, todo lo que quieras.
 </p>
 
@@ -15,7 +15,7 @@
   <a href="https://trivial.hugoperezvigo.es/"><img alt="demo" src="https://img.shields.io/badge/demo-en%20vivo-4ea8ff?style=flat-square&labelColor=1a1a1e"></a>
   <img alt="licencia" src="https://img.shields.io/badge/licencia-CC0%201.0-8E8E93?style=flat-square&labelColor=1a1a1e">
   <img alt="stack" src="https://img.shields.io/badge/HTML%20%2B%20CSS%20%2B%20JS-sin%20build-8E8E93?style=flat-square&labelColor=1a1a1e">
-  <img alt="preguntas" src="https://img.shields.io/badge/686-preguntas-8E8E93?style=flat-square&labelColor=1a1a1e">
+  <img alt="preguntas" src="https://img.shields.io/badge/683-preguntas-8E8E93?style=flat-square&labelColor=1a1a1e">
 </p>
 
 ---
@@ -48,7 +48,7 @@ servidor: diez preguntas, cuatro opciones y un marcador al final.
 
 ## Las preguntas
 
-**686 preguntas** repartidas en **9 categorías**:
+**683 preguntas** repartidas en **9 categorías**:
 
 | Categoría | Preguntas |
 |---|---|
@@ -105,7 +105,7 @@ Trivial/
 ├── index.html          ← las tres pantallas: portada, partida y resultado
 ├── style.css
 ├── script.js           ← lógica del juego, estadísticas y compartir
-├── data.js             ← las 686 preguntas
+├── data.js             ← las 683 preguntas
 ├── Dockerfile          ← nginx:alpine
 ├── docker-compose.yml  # puerto 8082
 ├── robots.txt
