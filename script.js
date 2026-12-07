@@ -170,10 +170,10 @@
     }
   }
 
-  function markDailyPlayed(score, total) {
+  function markDailyPlayed(score, total, results) {
     localStorage.setItem(
       DAILY_KEY,
-      JSON.stringify({ seed: getDailySeed(), score, total, date: new Date().toISOString() })
+      JSON.stringify({ seed: getDailySeed(), score, total, results, date: new Date().toISOString() })
     );
   }
 
@@ -196,7 +196,11 @@
       pool = shuffle(QUESTIONS);
     }
 
-    return pool.slice(0, QUESTIONS_PER_GAME);
+    // Baraja también las opciones: en los datos la correcta suele ir en la B.
+    return pool.slice(0, QUESTIONS_PER_GAME).map((q) => {
+      const order = shuffleSeeded([0, 1, 2, 3], rng);
+      return { ...q, a: order.map((i) => q.a[i]), c: order.indexOf(q.c) };
+    });
   }
 
   function startGame(daily) {
@@ -204,7 +208,9 @@
 
     if (daily && hasPlayedDaily()) {
       const prev = getDailyResult();
-      showResults(prev.score, prev.total, daily);
+      score = prev.score;
+      results = prev.results || [];
+      showResults(prev.score, prev.total, false);
       return;
     }
 
@@ -276,16 +282,17 @@
   function nextQuestion() {
     currentIndex++;
     if (currentIndex >= QUESTIONS_PER_GAME) {
-      if (isDaily) markDailyPlayed(score, QUESTIONS_PER_GAME);
+      if (isDaily) markDailyPlayed(score, QUESTIONS_PER_GAME, results);
       showResults(score, QUESTIONS_PER_GAME, isDaily);
     } else {
       loadQuestion();
     }
   }
 
-  function showResults(correct, total, daily) {
+  // countStats: solo al terminar una partida diaria nueva, no al reabrirla.
+  function showResults(correct, total, countStats) {
     const pct = Math.round((correct / total) * 100);
-    const stats = daily ? updateStats(correct, total) : getStats();
+    const stats = countStats ? updateStats(correct, total) : getStats();
 
     let emoji, title;
     if (pct >= 90) { emoji = "🏆"; title = "¡Increíble!"; }
@@ -316,7 +323,7 @@
 
   function copyShare() {
     const shareEmojis = results.map((r) => (r ? "🟩" : "🟥")).join("");
-    const text = `Trivial del Día\n${shareEmojis}\n${score}/${QUESTIONS_PER_GAME}`;
+    const text = `Trivial del Día\n${shareEmojis}\n${score}/${results.length || QUESTIONS_PER_GAME}`;
     navigator.clipboard.writeText(text).then(() => {
       btnShare.textContent = "✅ Copiado";
       setTimeout(() => {
